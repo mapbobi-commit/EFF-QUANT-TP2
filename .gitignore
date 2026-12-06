@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Graphiques et captures exportés dans les dossiers de données.
+data/**/*.png

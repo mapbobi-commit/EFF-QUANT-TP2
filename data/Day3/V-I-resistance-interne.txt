@@ -1,0 +1,9 @@
+Resistance interne
+I en mA et V en Volt
+incertitude 0.1 pour amplitude et 0.05 pour Volt
+5.0 - 0.069
+10.08 - 0.170
+15.0 - 0.267
+20.0 - 0.369
+25.1 - 0.470
+30.0 - 0.568

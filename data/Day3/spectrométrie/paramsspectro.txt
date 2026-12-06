@@ -1,0 +1,3 @@
+selon courant : T = 20 deg
+
+selon T : I = 16

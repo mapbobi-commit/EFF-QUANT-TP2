@@ -1,0 +1,16 @@
+resistance : 200 ohm, incertitude +- 1
+gain x : 10
+gain y : 100
+
+température incertitude +- 0.2
+
+angleT intensité 28.05mA +- 0.2mA
+
+Polarisateur intensité 28.05mA +- 0.2mA, température 20C
+
+angleI température 20C
+
+intensité spectromètre constante : 20.6
+température spectromètre constante : 20
+
+distance spectromètre : 27 +- 1
