@@ -1,4 +1,4 @@
-# EFF-QUANT-TP2 — Analyse de mesures expérimentales
+#LSC-TP2 — Analyse de mesures expérimentales
 
 Scripts Python utilisés pour traiter et tracer les mesures du TP. Les données
 brutes sont conservées dans `data/`, organisées par journée d'expérience.
